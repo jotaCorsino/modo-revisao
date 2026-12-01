@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "scope": "laboratory-only",
+  "moduleVersion": "m0.7-dev.2",
+  "pluginVersion": "0.1.0-dev.2",
+  "source": {
+    "repository": "historical-private-origin",
+    "commit": "c6baf92ed5bbc3bc4806c7b9b74f06df45ebfa10"
+  },
+  "files": [
+    {
+      "source": "review/module/modo-revisao.js",
+      "destination": "assets/modo-revisao.js",
+      "gitBlobSha": "26a6706fda87388e1e753bed5acedfcf5ba2a311",
+      "sha256": "9272c82eb01e3835d4b279385cf3a5db64854ef4061c2c126918199b6e87e382"
+    },
+    {
+      "source": "review/module/modo-revisao.css",
+      "destination": "assets/modo-revisao.css",
+      "gitBlobSha": "4fde9316cc90ef8bc2de139569d25bfcd81a726b",
+      "sha256": "8458319a24c92d631b5d87b5f5535cac8894ae89d5b2c38c262725fc3f76f2cf"
+    },
+    {
+      "source": "review/module/licenses/TABLER-ICONS-MIT.txt",
+      "destination": "assets/licenses/TABLER-ICONS-MIT.txt",
+      "gitBlobSha": "3e82379dab3fe93d9ee22251949604ed63ddea39",
+      "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+    }
+  ]
+}

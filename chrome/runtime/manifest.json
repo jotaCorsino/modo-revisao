@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Modo Revisão — laboratório",
+  "version": "0.1.5",
+  "version_name": "0.1.0-dev.6",
+  "description": "Revisão visual local. Candidata de laboratório, não distribuível.",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Modo Revisão",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ]
+}

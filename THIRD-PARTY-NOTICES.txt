@@ -1,0 +1,5 @@
+Licenças de terceiros
+
+Tabler Icons: MIT, copyright e licença em TABLER-ICONS-MIT.txt nos pacotes, ou review/module/licenses/TABLER-ICONS-MIT.txt na árvore de fontes.
+PHPMailer v7.1.1: LGPL-2.1-only, dependência externa do backend opcional; não incluída nos ZIPs.
+A licença MIT própria não substitui os avisos de terceiros.

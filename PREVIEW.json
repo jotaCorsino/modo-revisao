@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "members": 6,
+      "name": "modo-revisao-web-m0.7-dev.2-preview.zip",
+      "sha256": "38f66a9ef439d5299ac0fcac7302f72d4bac0df94e507ded978bc230688a8788"
+    },
+    {
+      "members": 7,
+      "name": "modo-revisao-wordpress-0.1.0-dev.2-preview.zip",
+      "sha256": "f0f8204c12682b9ee37baa473ac440f84e3dcb1401a58ab8e7cac7f19bbf6f5d"
+    },
+    {
+      "members": 14,
+      "name": "modo-revisao-chrome-0.1.0-dev.6-preview.zip",
+      "sha256": "1a2e41c92d6651ff2bf0a3307af3ea1df6755a9d524358cda2e9c6c41eaeb56c"
+    }
+  ],
+  "channel": "development-preview",
+  "chromeRuntimeFiles": [
+    {
+      "name": "TABLER-ICONS-MIT.txt",
+      "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+    },
+    {
+      "name": "bootstrap.js",
+      "sha256": "ff0685a3dfd757706e4562b6db5ddca4a59e647ee668f8114dacd3c82cbfcbab"
+    },
+    {
+      "name": "content.js",
+      "sha256": "ea6faf43d2560f7168b6d7dc5953a050e6b889411614f92f069ee58bdf416177"
+    },
+    {
+      "name": "manifest.json",
+      "sha256": "167e8eb0ec53aaedd7b96f808e12eff39a90de68411d5edda2d8943669add15c"
+    },
+    {
+      "name": "modo-revisao.css",
+      "sha256": "8458319a24c92d631b5d87b5f5535cac8894ae89d5b2c38c262725fc3f76f2cf"
+    },
+    {
+      "name": "popup.css",
+      "sha256": "7c0b1ba2ece8a413038aaa3307865af0eef7bc84899e557c0e6085272fa24949"
+    },
+    {
+      "name": "popup.html",
+      "sha256": "71f63d184374209844ec8cd1ef569c424c71d87dda2f22463e28af7dc1213b15"
+    },
+    {
+      "name": "popup.js",
+      "sha256": "0ea84d8b38ad3bcd143cc79933cb8ee8c3c4a5733fa5c0a751a04e82d6569c33"
+    },
+    {
+      "name": "repository-adapter.js",
+      "sha256": "d017a0926b3e2e0fdcea136b232f5f37d5cd1839529ab949c64c595f56829032"
+    },
+    {
+      "name": "repository.generated.js",
+      "sha256": "bf34f12afef618b97205ee3807254befc36bdc2c1d7015a30ef7e22cb05ad10e"
+    },
+    {
+      "name": "site-policy.js",
+      "sha256": "79373d72762b5c5faa72d0f454d98a5f3089feee0bfd16650fc9906d62f11e44"
+    },
+    {
+      "name": "ui.generated.js",
+      "sha256": "c58b67b2ecfd44e9d95dafa61eff07631cf0c05f53e337fa28b8e1f78fc0d11e"
+    },
+    {
+      "name": "worker.js",
+      "sha256": "c5615d40d045cf536b5bfcd6d0f817104f91e907ec416ce3f976bafbebce3682"
+    }
+  ],
+  "chromeVersion": "0.1.0-dev.6",
+  "license": "MIT",
+  "limits": "Laboratory QA and visual acceptance; not universal compatibility or consumer installation approval.",
+  "moduleVersion": "m0.7-dev.2",
+  "repository": "jotaCorsino/modo-revisao",
+  "wordpressVersion": "0.1.0-dev.2"
+}

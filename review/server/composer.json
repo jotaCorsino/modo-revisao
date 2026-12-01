@@ -1,0 +1,10 @@
+{
+  "name": "jotacorsino/modo-revisao-send",
+  "description": "Backend SMTP do Modo de Revisão (somente preview privado)",
+  "private": true,
+  "require": {
+    "php": "^8.2",
+    "ext-json": "*",
+    "phpmailer/phpmailer": "^7.1.1"
+  }
+}

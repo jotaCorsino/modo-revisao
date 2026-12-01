@@ -1,0 +1,18 @@
+Modo Revisão — plugin de laboratório 0.1.0-dev.2
+Núcleo: m0.7-dev.2. Prévia de desenvolvimento; não autorizado para produção.
+Requer PHP 8.2+ e WordPress 6.2+ (baseline técnica; versões suportadas dependem do QA real).
+
+Instale o ZIP no painel Plugins de uma instalação descartável autorizada.
+Ative o plugin; em Configurações > Modo Revisão informe projeto, revisão,
+endereço exato da instalação e selecione Habilitar revisão. Não reutilize
+identidades por adivinhação. Pare outras integrações antes de habilitar.
+Local: WP_ENVIRONMENT_TYPE=local, loopback, host e porta coincidentes.
+Homologação: WP_ENVIRONMENT_TYPE=staging, HTTPS, usuário autenticado com
+capacidade read e barreira externa privada para HTML e arquivos estáticos.
+Não usar em produção. Desative cache público/otimização dos assets;
+verifique separadamente proteção anônima e ausência em produção.
+Desabilitar ou desativar preserva os dados no navegador; ao trocar revisão,
+proteja primeiro o JSON e dados da origem. Não há migração automática.
+Modo manual JSON; nenhum backend SMTP incluído. O núcleo pode consultar
+api/send.php relativo aos assets; este caminho deve permanecer inexistente.
+A licença MIT dos ícones Tabler acompanha os assets. Código próprio: MIT (arquivo LICENSE).

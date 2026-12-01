@@ -1,0 +1,21 @@
+'use strict';
+// Unpacked laboratory artifact only, never a release.
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),out=process.argv[2]&&path.resolve(process.argv[2]);if(!out||fs.existsSync(out))throw Error('new output directory required');
+const sha=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+const asset=(name,expected,dest)=>{const src=path.join(root,name);if(sha(src)!==expected)throw Error('asset mismatch: '+name);fs.copyFileSync(src,path.join(out,dest),fs.constants.COPYFILE_EXCL);};
+fs.mkdirSync(out,{mode:0o700});
+for(const f of ['manifest.json','worker.js','content.js','popup.html','popup.css','popup.js','repository-adapter.js','site-policy.js','bootstrap.js'])fs.copyFileSync(path.join(root,'chrome/runtime',f),path.join(out,f),fs.constants.COPYFILE_EXCL);
+for(const [gen,dest] of [['generate-repository.cjs','repository.generated.js'],['generate-ui.cjs','ui.generated.js']])cp.execFileSync(process.execPath,[path.join(__dirname,gen),path.join(out,dest)],{stdio:'inherit'});
+const cssHash='8458319a24c92d631b5d87b5f5535cac8894ae89d5b2c38c262725fc3f76f2cf';
+const worker=fs.readFileSync(path.join(root,'chrome/runtime/worker.js'),'utf8');
+const runtimeHashes=[...worker.matchAll(/if\(digest!=='([a-f0-9]{64})'\)throw Error\('css-mismatch'\)/g)];
+if(runtimeHashes.length!==1||runtimeHashes[0][1]!==cssHash)throw Error('worker CSS integrity lock mismatch');
+asset('review/module/modo-revisao.css',cssHash,'modo-revisao.css');
+asset('review/module/licenses/TABLER-ICONS-MIT.txt','b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db','TABLER-ICONS-MIT.txt');
+for(const f of fs.readdirSync(out).filter(f=>f.endsWith('.js')))cp.execFileSync(process.execPath,['--check',path.join(out,f)],{stdio:'inherit'});
+const m=JSON.parse(fs.readFileSync(path.join(out,'manifest.json'),'utf8'));
+if(JSON.stringify(m.permissions)!=='["activeTab","scripting","storage"]'||['host_permissions','content_scripts','web_accessible_resources','externally_connectable'].some(k=>Object.hasOwn(m,k)))throw Error('manifest permissions');
+if(JSON.stringify(m.optional_host_permissions)!=='["https://*/*","http://127.0.0.1/*","http://localhost/*"]')throw Error('optional host scope');
+const files=fs.readdirSync(out).sort().map(name=>({name,sha256:sha(path.join(out,name))}));
+console.log(JSON.stringify({scope:'laboratory unpacked, no release',moduleVersion:'m0.7-dev.2',adapterVersion:m.version_name,files},null,2));console.log('CHROME_BUILD=PASS');

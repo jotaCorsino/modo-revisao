@@ -56,7 +56,7 @@ No Linux use sha256sum e no Windows Get-FileHash -Algorithm SHA256. Compare com 
 
 ## Envio e recuperação
 
-A exportação manual não exige backend. O servidor de envio PHP é opcional e separado: configuração privada, autenticação, CSRF, dependências fixadas, recibos e destinatários autorizados. O [manual técnico do backend](../BACKEND.md) não autoriza ativá-lo automaticamente.
+A exportação manual não exige backend. O servidor de envio PHP é opcional e separado: configuração privada, autenticação, CSRF, dependências fixadas, recibos e destinatários autorizados. Utilize, quando autorizado, o [complemento m0.7-dev.2-backend.1](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2-backend.1), que exige configuração explícita e elimina descoberta implícita. O [manual técnico do backend](../BACKEND.md) não autoriza ativá-lo automaticamente.
 
 Se precisar retirar a ferramenta, remova a integração somente da cópia de preview ou encerre o servidor local. Preserve o armazenamento original e o JSON. Para atualizar, seguir os gates A–E do [procedimento oficial](../../AGENT-UPDATE.md); a migração entre namespaces exige autorização, origem intacta e destino vazio. Sem mescla ou retorno automático. Não usar limpeza do navegador como rollback.
 

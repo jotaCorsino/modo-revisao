@@ -1,0 +1,32 @@
+{
+  "manifestVersion": "1",
+  "channel": "development-preview-backend-only",
+  "release": "m0.7-dev.2-backend.1",
+  "releaseUrl": "https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2-backend.1",
+  "sourceCommit": "9937b40abed499b5b2b3ff595386c73a1e7853b4",
+  "testedCommit": "6283729ab4e5c4eccb2332a62a23a83b6f6cc725",
+  "endpointBlobSha": "28ccc97a87712240bdf57ddd944e3ec874f08cd3",
+  "baseRelease": "m0.7-dev.2",
+  "baseReleaseCommit": "0bdf7d55d754ee451a9071396abdf99346d31b47",
+  "publishedAtUtc": "2026-12-01T03:06:25Z",
+  "assets": [
+    {
+      "name": "modo-revisao-backend-m0.7-dev.2-backend.1.zip",
+      "sha256": "d971e2c3f2f717b335a7e1a600de1b4582eb262eb2e4daeae14ac05d85395036",
+      "size": 10352
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "sha256": "2ab097b961b6ab407c3bf234ad1d830ce8706974f01c7710493c91447ee42eb8",
+      "size": 112
+    }
+  ],
+  "qa": {
+    "assertions": 35,
+    "phpLints": 2,
+    "scope": "Synthetic HTTP PHP comparison, SMTP stub; no real SMTP/TLS or consumer installation"
+  },
+  "baseReleaseUnchanged": true,
+  "consumerInstallationAuthorized": false,
+  "stable": false
+}

@@ -7,6 +7,7 @@ Ferramenta independente para **revisar páginas visualmente, marcar pontos e esc
 | Indicador | Situação |
 | --- | --- |
 | **Canal** | [Pré-release de desenvolvimento m0.7-dev.2](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2) — não é versão estável |
+| **Backend opcional** | [Complemento publicado m0.7-dev.2-backend.1](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2-backend.1) — configuração privada explícita obrigatória |
 | **Modalidades** | Web, WordPress e extensão Chrome |
 | **Qualidade** | QA funcional e visual de laboratório, com aceite registrado; não é certificação universal |
 | **Licença** | [MIT](LICENSE); [avisos de terceiros](THIRD-PARTY-NOTICES.txt) |
@@ -19,6 +20,7 @@ Ferramenta independente para **revisar páginas visualmente, marcar pontos e esc
 | Preparar seu próprio site ou preview | [Integração Web](docs/manuais/WEB.md) |
 | Instalar em uma homologação WordPress | [Plugin WordPress](docs/manuais/WORDPRESS.md) |
 | Revisar páginas autorizadas sem instalar código no site | [Extensão Chrome](docs/manuais/CHROME.md) |
+| Configurar envio opcional em preview privado | [Manual do backend](docs/BACKEND.md) |
 | Consultar todos os guias | [Central de manuais](docs/manuais/README.md) |
 
 O manual do usuário é comum às três modalidades. Os guias de instalação explicam as diferenças de permissões, ambiente e armazenamento.
@@ -38,9 +40,12 @@ O manual do usuário é comum às três modalidades. Os guias de instalação ex
 | Web | m0.7-dev.2 | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-web-m0.7-dev.2-preview.zip) |
 | WordPress | 0.1.0-dev.2 | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-wordpress-0.1.0-dev.2-preview.zip) |
 | Chrome | 0.1.0-dev.6 (manifesto 0.1.5) | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-chrome-0.1.0-dev.6-preview.zip) |
-| Código-fonte | m0.7-dev.2 | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-fontes-m0.7-dev.2-preview.zip) |
+| Backend opcional | m0.7-dev.2-backend.1 | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2-backend.1/modo-revisao-backend-m0.7-dev.2-backend.1.zip) |
+| Código-fonte histórico | m0.7-dev.2 | [Baixar ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-fontes-m0.7-dev.2-preview.zip) |
 
-[Release oficial](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2) · [Hashes SHA-256 dos quatro ZIPs](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/SHA256SUMS.txt) · [Manifesto fixado na tag](https://github.com/jotaCorsino/modo-revisao/blob/m0.7-dev.2/PREVIEW.json).
+[Release das modalidades](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2) · [Hashes SHA-256 dos quatro ZIPs](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/SHA256SUMS.txt) · [Manifesto fixado na tag](https://github.com/jotaCorsino/modo-revisao/blob/m0.7-dev.2/PREVIEW.json).
+
+**Backend:** [release complementar](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2-backend.1) · [SHA-256](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2-backend.1/SHA256SUMS.txt) · [registro de distribuição](BACKEND-RELEASE.json). O ZIP de fontes da primeira release contém o backend histórico; para novas instalações autorizadas de envio, use o complemento corrigido. Não substitua a configuração privada nem o diretório de recibos automaticamente.
 
 Confira o hash antes de extrair. Leia o manual da modalidade escolhida. O ZIP de código-fonte e os demais artefatos da release permanecem imutáveis; alterações documentais na branch principal não reempacotam a release.
 
@@ -54,10 +59,12 @@ Comece em [AGENT-UPDATE.md](AGENT-UPDATE.md). Fixe a release e hashes, preserve 
 - Não combine modalidades na mesma página. Os armazenamentos são separados.
 - Preserve projeto, revisão, origem e perfil; exporte notas e faça backup antes de atualizar. O JSON é relatório, não backup transacional completo.
 - WordPress 6.2+/PHP 8.2+ e Chrome 120+ são mínimos declarados, não uma matriz completa de compatibilidade.
-- O [backend de envio](docs/BACKEND.md) é opcional, separado e exige configuração explícita privada exclusiva e autorização própria. Na tag atual, não depender de descoberta automática de configuração. Aceite SMTP não comprova recebimento.
+- O [backend de envio](docs/BACKEND.md) é opcional, separado e exige configuração explícita privada exclusiva e autorização própria. O complemento publicado elimina a descoberta automática de configuração. Aceite SMTP não comprova recebimento.
 
 ## Histórico e roadmap
 
 A primeira pré-release independente foi publicada em 30/11/2026 (horário de Brasília), com as três modalidades e código-fonte MIT. [Histórico de releases](https://github.com/jotaCorsino/modo-revisao/releases).
+
+Em 01/12/2026, foi publicado o complemento de backend após QA PHP comparativo de laboratório (SMTP simulado), preservando as versões Web, WordPress e Chrome e a release anterior.
 
 Compatibilidade ampliada, migração entre instalações, sincronização, publicação nas lojas e promoção a stable não são capacidades homologadas. Novas evoluções exigem escopo e validação próprios.

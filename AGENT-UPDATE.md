@@ -10,6 +10,8 @@ Confirme modalidade (Web, WordPress ou Chrome), tecnologia, ambiente, versão in
 
 Use os ZIPs da [release](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2), o [manifesto da tag](https://github.com/jotaCorsino/modo-revisao/blob/m0.7-dev.2/PREVIEW.json) e o [arquivo SHA256SUMS.txt](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/SHA256SUMS.txt). Verifique os hashes dos pacotes e dos assets aplicáveis; não use HEAD, CDN alternativa ou cópia de outro site como distribuição. O manifesto contém os três pacotes executáveis e hashes do runtime Chrome; o checksum da release inclui também o ZIP de fontes. Identificadores históricos em locks não são commits desta origem pública.
 
+Para o backend opcional, use exclusivamente a [release complementar m0.7-dev.2-backend.1](https://github.com/jotaCorsino/modo-revisao/releases/tag/m0.7-dev.2-backend.1), [ZIP](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2-backend.1/modo-revisao-backend-m0.7-dev.2-backend.1.zip), [checksums](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2-backend.1/SHA256SUMS.txt) e [registro](BACKEND-RELEASE.json). A tag original contém a implementação histórica com descoberta implícita; não é a fonte recomendada de nova instalação SMTP. O complemento não substitui os ZIPs das modalidades.
+
 Escolha o guia: [Web](docs/manuais/WEB.md), [WordPress](docs/manuais/WORDPRESS.md), [Chrome](docs/manuais/CHROME.md).
 
 ## 3. Atualizar com recuperação (gates A–E)

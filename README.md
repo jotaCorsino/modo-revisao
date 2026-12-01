@@ -54,7 +54,7 @@ Comece em [AGENT-UPDATE.md](AGENT-UPDATE.md). Fixe a release e hashes, preserve 
 - Não combine modalidades na mesma página. Os armazenamentos são separados.
 - Preserve projeto, revisão, origem e perfil; exporte notas e faça backup antes de atualizar. O JSON é relatório, não backup transacional completo.
 - WordPress 6.2+/PHP 8.2+ e Chrome 120+ são mínimos declarados, não uma matriz completa de compatibilidade.
-- O [backend de envio](docs/BACKEND.md) é opcional, separado e exige configuração e autorização próprias. Aceite SMTP não comprova recebimento.
+- O [backend de envio](docs/BACKEND.md) é opcional, separado e exige configuração explícita privada exclusiva e autorização própria. Na tag atual, não depender de descoberta automática de configuração. Aceite SMTP não comprova recebimento.
 
 ## Histórico e roadmap
 

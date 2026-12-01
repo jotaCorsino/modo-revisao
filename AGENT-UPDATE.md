@@ -24,7 +24,7 @@ Escolha o guia: [Web](docs/manuais/WEB.md), [WordPress](docs/manuais/WORDPRESS.m
 
 Para Web/WordPress, preserve data-project e data-revision, que identificam projeto e ciclo, não versão do módulo. Na extensão, preserve origem exata e perfil. O armazenamento não é compartilhado entre modalidades. Não mesclar JSON, apagar storage ou presumir migração. Transferência de legado, quando oferecida, é explícita e exige destino apropriado sem conflito; não altere origem para tentar recuperar notas. Sem gravação segura, preserve a recuperação.
 
-Backend é separado e só pode ser alterado com autorização específica. O [contrato de envio](docs/BACKEND.md) não autoriza ativação. Não reenviar automaticamente quando houver resultado incerto.
+Backend é separado e só pode ser alterado com autorização específica. Use REVIEW_SEND_CONFIG_PATH absoluto, privado e exclusivo da instalação; mantenha o backend desativado se não houver configuração autorizada. Não confiar em descoberta automática nem compartilhar recibos. O [contrato de envio](docs/BACKEND.md) não autoriza ativação. Não reenviar automaticamente quando houver resultado incerto.
 
 ## 4. Evidenciar e entregar
 

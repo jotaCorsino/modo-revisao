@@ -71,28 +71,17 @@ function is_private_path(string $path, string $webRoot): bool
         && !str_ends_with($normalized, '/public_html');
 }
 /**
- * Preferir configuração privada absoluta indicada pelo operador.
- * Para hosts com layout histórico public_html, manter fallback delimitado por slug:
- * HOME/.config/modo-revisao-sites/<slug>/send-config.php
- * A variável explícita tem precedência e falha fechada quando inválida.
+ * Exigir configuração privada absoluta indicada expressamente pelo operador.
+ * Sem configuração válida, o endpoint permanece indisponível.
+ * Não descobrir configurações de outras instalações por geometria do host.
  */
 function resolve_config_path(): string|false
 {
     $configured = getenv('REVIEW_SEND_CONFIG_PATH');
-    if (is_string($configured)) {
-        return str_starts_with($configured, '/') ? realpath($configured) : false;
-    }
-
-    // Esperado: HOME/public_html/preview.DOMINIO/SLUG/_review/api/send.php
-    $publicHtml = dirname(__DIR__, 4);
-    $slug = basename(dirname(__DIR__, 2));
-    if (basename($publicHtml) !== 'public_html' ||
-        !preg_match('/^[a-z0-9][a-z0-9_-]*$/iD', $slug)) {
+    if (!is_string($configured) || !str_starts_with($configured, '/')) {
         return false;
     }
-    $privatePath = dirname(__DIR__, 5) . '/.config/modo-revisao-sites/'
-        . $slug . '/send-config.php';
-    return realpath($privatePath);
+    return realpath($configured);
 }
 // Only a single mailbox from trusted server configuration, never a display-name/list.
 function valid_mailbox(mixed $value): bool

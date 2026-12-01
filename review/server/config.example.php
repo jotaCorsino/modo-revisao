@@ -2,7 +2,7 @@
 /**
  * Modelo de configuração privada, fora do webroot (0600; diretórios 0700).
  * Domínios .example/.invalid e caminhos abaixo são fictícios.
- * Defina REVIEW_SEND_CONFIG_PATH com caminho absoluto para arquivo privado.
+ * Defina REVIEW_SEND_CONFIG_PATH com caminho absoluto para arquivo privado exclusivo desta instalação; obrigatório nesta correção. Sem configuração explícita, o envio fica indisponível.
  * Nunca inclua senha real no repositório ou em logs. Ajuste ao ambiente autorizado.
  * Não habilitar envio antes de configurar, testar e homologar o backend.
  */

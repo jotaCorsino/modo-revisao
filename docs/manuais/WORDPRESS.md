@@ -11,7 +11,7 @@
 
 ## 2. Conferir o pacote
 
-Receba o ZIP aprovado do responsável. Identidade de laboratório:
+[Baixe o ZIP da pré-release](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-wordpress-0.1.0-dev.2-preview.zip). Identidade do pacote:
 
 ```text
 modo-revisao-wordpress-0.1.0-dev.2-preview.zip
@@ -34,8 +34,8 @@ O plugin usa o núcleo compartilhado e mantém a exportação manual. Não inclu
 
 Em Configurações, Modo Revisão, desabilite a revisão e salve; ou desative o plugin. Isso não é exclusão de comentários. Preserve os dados locais, o perfil/origem e o JSON.
 
-Para atualizar, aguarde versão oficialmente autorizada, faça backup e ensaio isolado seguindo gates A–E. Não sobrescreva a origem nem mantenha duas integrações. Ao alterar o ciclo de feedback, confirme a troca somente após proteger as notas anteriores.
+Para atualizar, aguarde versão oficialmente autorizada, faça backup e ensaio isolado seguindo os [gates A–E](../../AGENT-UPDATE.md). Não sobrescreva a origem nem mantenha duas integrações. Ao alterar o ciclo de feedback, confirme a troca somente após proteger as notas anteriores.
 
 Se a barra não aparecer, confira tipo de ambiente, endereço exato, sessão e opt-in; compare hashes e verifique cache/enqueue. Não mude staging para local ou afrouxe controles para obter um resultado positivo. Se houver contexto incerto, consulte as notas sem forçar a captura. Em falha, desabilite a candidata, restaure a integração anterior autorizada e faça smoke de recuperação. Preserve a origem das notas.
 
-Contrato e evidências WordPress · [Guia de utilização](UTILIZACAO.md).
+[Guia de utilização](UTILIZACAO.md).

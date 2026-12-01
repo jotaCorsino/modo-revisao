@@ -4,7 +4,7 @@
 
 ## 1. Preparar o pacote
 
-Use Chrome desktop em perfil de laboratório separado, sem login/sincronização. O manifesto declara Chrome mínimo 120, não uma matriz completa de compatibilidade. Receba o ZIP autorizado, confira SHA-256 e extraia em diretório novo.
+Use Chrome desktop em perfil de laboratório separado, sem login/sincronização. O manifesto declara Chrome mínimo 120, não uma matriz completa de compatibilidade. [Baixe o ZIP da pré-release](https://github.com/jotaCorsino/modo-revisao/releases/download/m0.7-dev.2/modo-revisao-chrome-0.1.0-dev.6-preview.zip), confira SHA-256 e extraia em diretório novo.
 
 modo-revisao-chrome-0.1.0-dev.6-preview.zip
 
@@ -12,7 +12,7 @@ SHA-256: 1a2e41c92d6651ff2bf0a3307af3ea1df6755a9d524358cda2e9c6c41eaeb56c
 
 ## 2. Carregar no Chrome
 
-Em chrome://extensions/, ative Modo do desenvolvedor, clique Carregar sem compactação e selecione a pasta extraída que contém manifest.json. Confira a versão 0.1.5 / 0.1.0-dev.6. O pacote contém os 13 arquivos da extensão e LICENSE; não inclui fixture ou QA. Preserve instalações e dados anteriores.
+Em chrome://extensions/, ative Modo do desenvolvedor, clique Carregar sem compactação e selecione a pasta extraída que contém manifest.json. Confira a versão 0.1.5 / 0.1.0-dev.6. O pacote contém os 13 arquivos da extensão e LICENSE; não inclui fixture ou QA. Os hashes individuais dos 13 arquivos estão no [manifesto da tag](https://github.com/jotaCorsino/modo-revisao/blob/m0.7-dev.2/PREVIEW.json). Não modificar os arquivos. Preserve instalações e dados anteriores.
 
 ## 3. Ativar e utilizar
 
@@ -35,6 +35,6 @@ A revogação da permissão pelo Chrome é uma ação distinta. Use o controle d
 - O armazenamento da extensão é separado do site, vinculado ao perfil e à instalação. Não remover a extensão nem limpar dados para resolver um problema. Não há sincronização automática entre perfis/dispositivos.
 - Quando aparecer **Recuperar uma revisão existente**, selecione apenas identidade inequívoca da mesma origem; é uma associação explícita, não importação/mescla de arquivos JSON.
 - Se a página mudar, feche e reabra o popup, confira a origem e a autorização. Se o contexto do elemento for incerto, consulte a nota na lista sem forçar um pin.
-- Para atualização, preserve ZIP, perfil, exportação e dados anteriores, siga um procedimento aprovado. A migração entre instalações reais não foi homologada. Não substituir pasta carregada nem presumir preservação de identidade de extensão entre diretórios.
+- Para atualização, preserve ZIP, perfil, exportação e dados anteriores, siga o [procedimento de atualização](../../AGENT-UPDATE.md). A migração entre instalações reais não foi homologada. Não substituir pasta carregada nem presumir preservação de identidade de extensão entre diretórios.
 
-A extensão não inclui envio SMTP; o JSON é entregue manualmente. Contrato e QA Chrome · [Guia comum](UTILIZACAO.md).
+A extensão não inclui envio SMTP; o JSON é entregue manualmente. [Guia comum](UTILIZACAO.md).

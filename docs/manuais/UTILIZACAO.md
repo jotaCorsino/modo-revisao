@@ -4,7 +4,7 @@ Guia comum a Web, WordPress e Chrome. A instalação é responsabilidade de quem
 
 ## 1. Iniciar uma revisão
 
-Abra a página preparada pelo responsável. Na extensão Chrome, habilite primeiro o site pelo ícone da extensão, conforme o [manual Chrome](CHROME.md). A barra inferior reúne as ferramentas. Na candidata visual testada, o dock é preto em standby e azul sólido durante a revisão.
+Abra a página preparada pelo responsável. Na extensão Chrome, habilite primeiro o site pelo ícone da extensão, conforme o [manual Chrome](CHROME.md). A barra inferior reúne as ferramentas. Na pré-release publicada, o dock é preto em standby e azul sólido durante a revisão.
 
 - **Começar revisão** inicia o modo de anotação; **Continuar revisão** retoma uma revisão com comentários existentes.
 - **Anotar** habilita a seleção de elementos. A ferramenta destaca o alvo sob o ponteiro.
@@ -47,7 +47,7 @@ Somente a integração Web com backend separado, autorizado e testado pode ofere
 
 Não feche nem recarregue uma página com rascunho ou gravação incerta. Consulte o painel i. Se oferecida, use **Baixar recuperação**, preserve o arquivo e siga a orientação de tentar novamente somente quando a ferramenta permitir. Não limpe dados do site, não apague o perfil e não altere a identidade da revisão para tentar resolver.
 
-O JSON normal é um relatório, não uma cópia integral do repositório transacional. A recuperação técnica de uma instalação existente exige backup e procedimento autorizado. Veja atualização por agentes.
+O JSON normal é um relatório, não uma cópia integral do repositório transacional. A recuperação técnica de uma instalação existente exige backup e procedimento autorizado. Veja [atualização por agentes](../../AGENT-UPDATE.md).
 
 ## 7. Conferência antes de encerrar
 
